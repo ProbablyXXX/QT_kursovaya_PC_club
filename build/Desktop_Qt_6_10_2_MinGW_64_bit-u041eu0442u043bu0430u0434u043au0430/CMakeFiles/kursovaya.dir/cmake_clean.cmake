@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/kursovaya_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/kursovaya_autogen.dir/ParseCache.txt"
+  "kursovaya_autogen"
+  "CMakeFiles/kursovaya.dir/computer_dialog.cpp.obj"
+  "CMakeFiles/kursovaya.dir/computer_dialog.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/computerclub.cpp.obj"
+  "CMakeFiles/kursovaya.dir/computerclub.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/kursovaya_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/kursovaya.dir/kursovaya_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/login_dialog.cpp.obj"
+  "CMakeFiles/kursovaya.dir/login_dialog.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/main.cpp.obj"
+  "CMakeFiles/kursovaya.dir/main.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/managers/datamanager.cpp.obj"
+  "CMakeFiles/kursovaya.dir/managers/datamanager.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/models/computer.cpp.obj"
+  "CMakeFiles/kursovaya.dir/models/computer.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/models/session.cpp.obj"
+  "CMakeFiles/kursovaya.dir/models/session.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/models/tariff.cpp.obj"
+  "CMakeFiles/kursovaya.dir/models/tariff.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/models/user.cpp.obj"
+  "CMakeFiles/kursovaya.dir/models/user.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/register_dialog.cpp.obj"
+  "CMakeFiles/kursovaya.dir/register_dialog.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/session_dialog.cpp.obj"
+  "CMakeFiles/kursovaya.dir/session_dialog.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/tariff_dialog.cpp.obj"
+  "CMakeFiles/kursovaya.dir/tariff_dialog.cpp.obj.d"
+  "kursovaya.exe"
+  "kursovaya.exe.manifest"
+  "kursovaya.pdb"
+  "kursovaya_autogen/mocs_compilation.cpp"
+  "kursovaya_autogen/timestamp"
+  "libkursovaya.dll.a"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/kursovaya.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
