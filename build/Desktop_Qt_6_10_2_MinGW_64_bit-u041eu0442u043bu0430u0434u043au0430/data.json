@@ -1,0 +1,112 @@
+{
+    "computers": [
+        {
+            "id": 1,
+            "number": 1,
+            "specs": "Intel i7, 16GB RAM, RTX 3060",
+            "status": 0
+        },
+        {
+            "id": 2,
+            "number": 2,
+            "specs": "Intel i5, 8GB RAM, GTX 1660",
+            "status": 0
+        },
+        {
+            "id": 3,
+            "number": 3,
+            "specs": "AMD Ryzen 5, 16GB RAM, RTX 3070",
+            "status": 0
+        },
+        {
+            "id": 5,
+            "number": 4,
+            "specs": "Intel i5, 8GB RAM, GTX 1660",
+            "status": 2
+        }
+    ],
+    "sessions": [
+        {
+            "computerId": 1,
+            "endTime": "2026-04-17T12:35:49",
+            "id": 2,
+            "startTime": "2026-04-17T11:35:49",
+            "status": 4,
+            "tariffId": 2,
+            "totalPrice": 300,
+            "userId": 1
+        },
+        {
+            "computerId": 2,
+            "endTime": "2026-04-17T12:42:08",
+            "id": 4,
+            "startTime": "2026-04-17T11:42:08",
+            "status": 3,
+            "tariffId": 2,
+            "totalPrice": 300,
+            "userId": 4
+        },
+        {
+            "computerId": 3,
+            "endTime": "2026-04-17T12:49:56",
+            "id": 6,
+            "startTime": "2026-04-17T11:49:56",
+            "status": 3,
+            "tariffId": 1,
+            "totalPrice": 100,
+            "userId": 1
+        }
+    ],
+    "tariffs": [
+        {
+            "description": "Обычный тариф",
+            "id": 1,
+            "name": "Стандартный",
+            "pricePerHour": 100
+        },
+        {
+            "description": "VIP тариф с приоритетом",
+            "id": 2,
+            "name": "VIP",
+            "pricePerHour": 200
+        },
+        {
+            "description": "С 22:00 до 08:00",
+            "id": 3,
+            "name": "Ночной",
+            "pricePerHour": 70
+        }
+    ],
+    "users": [
+        {
+            "balance": 400,
+            "id": 1,
+            "login": "admin",
+            "name": "Администратор",
+            "password": "adminadmin",
+            "phone": "+7-999-999-99-99",
+            "registrationDate": "2026-04-17T11:31:05",
+            "role": 0
+        },
+        {
+            "balance": 0,
+            "id": 2,
+            "login": "client",
+            "name": "Иванов Иван",
+            "password": "123",
+            "phone": "+7-999-888-77-66",
+            "registrationDate": "2026-04-17T11:31:05",
+            "role": 1
+        },
+        {
+            "balance": 9800,
+            "id": 4,
+            "login": "pupkin",
+            "name": "салфетка11",
+            "password": "123456",
+            "phone": "89137741241477777",
+            "registrationDate": "2026-04-17T11:41:13",
+            "role": 1
+        }
+    ]
+}

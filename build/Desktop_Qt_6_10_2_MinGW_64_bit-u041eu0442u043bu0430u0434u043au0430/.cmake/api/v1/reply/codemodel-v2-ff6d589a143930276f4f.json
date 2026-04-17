@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "kursovaya",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "kursovaya::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kursovaya-Debug-5961e6f6f11e601e493b.json",
+					"name" : "kursovaya",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kursovaya_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kursovaya_autogen-Debug-7fc2207ba4a348ae323a.json",
+					"name" : "kursovaya_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kursovaya_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kursovaya_autogen_timestamp_deps-Debug-f52b52e3842ce0930167.json",
+					"name" : "kursovaya_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/build/Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430",
+		"source" : "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
