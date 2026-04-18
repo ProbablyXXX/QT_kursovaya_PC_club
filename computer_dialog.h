@@ -14,7 +14,7 @@ class ComputerDialog : public QDialog
 
 public:
     explicit ComputerDialog(QWidget *parent = nullptr);
-    explicit ComputerDialog(Computer* computer, QWidget *parent = nullptr); // Для редактирования
+    explicit ComputerDialog(Computer* computer, QWidget *parent = nullptr);
     ~ComputerDialog();
 
 private slots:
@@ -24,9 +24,10 @@ private slots:
 private:
     void loadStatuses();
     void clearInputs();
+    bool isNumberUnique(int number, int excludeId);  // ← ДОБАВИТЬ
 
     Ui::ComputerDialog *ui;
-    Computer* m_editComputer; // nullptr если создание нового
+    Computer* m_editComputer;
 };
 
 #endif // COMPUTER_DIALOG_H

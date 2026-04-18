@@ -22,9 +22,9 @@ void DataManager::loadData(const QString& filename)
         addComputer(Computer(2, 2, "Intel i5, 8GB RAM, GTX 1660", StatusFree));
         addComputer(Computer(3, 3, "AMD Ryzen 5, 16GB RAM, RTX 3070", StatusFree));
 
-        addTariff(Tariff(1, "Стандартный", 100, "Обычный тариф"));
-        addTariff(Tariff(2, "VIP", 200, "VIP тариф с приоритетом"));
-        addTariff(Tariff(3, "Ночной", 70, "С 22:00 до 08:00"));
+        addTariff(Tariff(1, "Стандартный", 100, "Обычный тариф", 0));
+        addTariff(Tariff(2, "VIP", 200, "VIP тариф", 0));
+        addTariff(Tariff(3, "Ночной", 70, "С 22:00 до 08:00", 30));
 
         addUser(User(1, "admin", "admin", "Администратор", "+7-999-999-99-99", RoleAdmin));
         addUser(User(2, "client", "123", "Иванов Иван", "+7-999-888-77-66", RoleClient));

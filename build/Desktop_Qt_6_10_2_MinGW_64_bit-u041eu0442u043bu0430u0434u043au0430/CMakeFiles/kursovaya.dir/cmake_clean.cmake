@@ -24,6 +24,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/kursovaya.dir/models/user.cpp.obj.d"
   "CMakeFiles/kursovaya.dir/register_dialog.cpp.obj"
   "CMakeFiles/kursovaya.dir/register_dialog.cpp.obj.d"
+  "CMakeFiles/kursovaya.dir/session_details_dialog.cpp.obj"
+  "CMakeFiles/kursovaya.dir/session_details_dialog.cpp.obj.d"
   "CMakeFiles/kursovaya.dir/session_dialog.cpp.obj"
   "CMakeFiles/kursovaya.dir/session_dialog.cpp.obj.d"
   "CMakeFiles/kursovaya.dir/session_manager_dialog.cpp.obj"

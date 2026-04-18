@@ -46,6 +46,7 @@ template <> constexpr inline auto ComputerClub::qt_create_metaobjectdata<qt_meta
         "on_actionManageComputers_triggered",
         "on_actionManageTariffs_triggered",
         "on_actionManageUsers_triggered",
+        "on_actionManageSessions_triggered",
         "on_actionNewSession_triggered",
         "on_actionMySessions_triggered",
         "on_actionRevenueReport_triggered",
@@ -56,8 +57,7 @@ template <> constexpr inline auto ComputerClub::qt_create_metaobjectdata<qt_meta
         "on_twComputers_itemDoubleClicked",
         "QTableWidgetItem*",
         "item",
-        "on_twSessions_itemDoubleClicked",
-        "on_actionManageSessions_triggered"
+        "on_twSessions_itemDoubleClicked"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -71,30 +71,30 @@ template <> constexpr inline auto ComputerClub::qt_create_metaobjectdata<qt_meta
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_actionManageUsers_triggered'
         QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_actionNewSession_triggered'
+        // Slot 'on_actionManageSessions_triggered'
         QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_actionMySessions_triggered'
+        // Slot 'on_actionNewSession_triggered'
         QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_actionRevenueReport_triggered'
+        // Slot 'on_actionMySessions_triggered'
         QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_actionComputersLoad_triggered'
+        // Slot 'on_actionRevenueReport_triggered'
         QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_actionAbout_triggered'
+        // Slot 'on_actionComputersLoad_triggered'
         QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_btnTopUpBalance_clicked'
+        // Slot 'on_actionAbout_triggered'
         QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_btnNewSession_clicked'
+        // Slot 'on_btnTopUpBalance_clicked'
         QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_btnNewSession_clicked'
+        QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_twComputers_itemDoubleClicked'
-        QtMocHelpers::SlotData<void(QTableWidgetItem *)>(14, 2, QMC::AccessPrivate, QMetaType::Void, {{
-            { 0x80000000 | 15, 16 },
+        QtMocHelpers::SlotData<void(QTableWidgetItem *)>(15, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { 0x80000000 | 16, 17 },
         }}),
         // Slot 'on_twSessions_itemDoubleClicked'
-        QtMocHelpers::SlotData<void(QTableWidgetItem *)>(17, 2, QMC::AccessPrivate, QMetaType::Void, {{
-            { 0x80000000 | 15, 16 },
+        QtMocHelpers::SlotData<void(QTableWidgetItem *)>(18, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { 0x80000000 | 16, 17 },
         }}),
-        // Slot 'on_actionManageSessions_triggered'
-        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -123,16 +123,16 @@ void ComputerClub::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id
         case 2: _t->on_actionManageComputers_triggered(); break;
         case 3: _t->on_actionManageTariffs_triggered(); break;
         case 4: _t->on_actionManageUsers_triggered(); break;
-        case 5: _t->on_actionNewSession_triggered(); break;
-        case 6: _t->on_actionMySessions_triggered(); break;
-        case 7: _t->on_actionRevenueReport_triggered(); break;
-        case 8: _t->on_actionComputersLoad_triggered(); break;
-        case 9: _t->on_actionAbout_triggered(); break;
-        case 10: _t->on_btnTopUpBalance_clicked(); break;
-        case 11: _t->on_btnNewSession_clicked(); break;
-        case 12: _t->on_twComputers_itemDoubleClicked((*reinterpret_cast<std::add_pointer_t<QTableWidgetItem*>>(_a[1]))); break;
-        case 13: _t->on_twSessions_itemDoubleClicked((*reinterpret_cast<std::add_pointer_t<QTableWidgetItem*>>(_a[1]))); break;
-        case 14: _t->on_actionManageSessions_triggered(); break;
+        case 5: _t->on_actionManageSessions_triggered(); break;
+        case 6: _t->on_actionNewSession_triggered(); break;
+        case 7: _t->on_actionMySessions_triggered(); break;
+        case 8: _t->on_actionRevenueReport_triggered(); break;
+        case 9: _t->on_actionComputersLoad_triggered(); break;
+        case 10: _t->on_actionAbout_triggered(); break;
+        case 11: _t->on_btnTopUpBalance_clicked(); break;
+        case 12: _t->on_btnNewSession_clicked(); break;
+        case 13: _t->on_twComputers_itemDoubleClicked((*reinterpret_cast<std::add_pointer_t<QTableWidgetItem*>>(_a[1]))); break;
+        case 14: _t->on_twSessions_itemDoubleClicked((*reinterpret_cast<std::add_pointer_t<QTableWidgetItem*>>(_a[1]))); break;
         default: ;
         }
     }

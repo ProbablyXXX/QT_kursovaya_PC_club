@@ -32,8 +32,9 @@ public:
     SessionStatus getStatus() const { return m_status; }
 
     // Сеттеры
-    void setStatus(SessionStatus status) { m_status = status; }
+    void setEndTime(const QDateTime& endTime) { m_endTime = endTime; }
     void setTotalPrice(double price) { m_totalPrice = price; }
+    void setStatus(SessionStatus status) { m_status = status; }
 
     // Вспомогательные методы
     double getDurationInHours() const;

@@ -429,11 +429,12 @@ CMakeFiles/kursovaya.dir/computerclub.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/quuid.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsondocument.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsonparseerror.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/build/Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/kursovaya_autogen/include/ui_computerclub.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QVariant \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qvariant.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
- C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QApplication \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qapplication.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
@@ -483,10 +484,17 @@ CMakeFiles/kursovaya.dir/computerclub.cpp.obj: \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/computer.h \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/tariff.h \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/session.h \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\session_details_dialog.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\models/session.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\user_manager_dialog.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\session_manager_dialog.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmessagebox.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QDebug \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qdebug.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qdebug.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QProcess \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qprocess.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QApplication

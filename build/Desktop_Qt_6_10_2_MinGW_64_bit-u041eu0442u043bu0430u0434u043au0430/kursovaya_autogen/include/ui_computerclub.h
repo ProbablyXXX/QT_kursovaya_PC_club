@@ -27,7 +27,7 @@ QT_BEGIN_NAMESPACE
 class Ui_ComputerClub
 {
 public:
-    QAction *actionExit;
+    QAction *actionLogout;
     QAction *actionManageComputers;
     QAction *actionManageTariffs;
     QAction *actionManageUsers;
@@ -60,8 +60,8 @@ public:
         ComputerClub->resize(900, 600);
         ComputerClub->setMinimumSize(QSize(900, 600));
         ComputerClub->setMaximumSize(QSize(900, 600));
-        actionExit = new QAction(ComputerClub);
-        actionExit->setObjectName("actionExit");
+        actionLogout = new QAction(ComputerClub);
+        actionLogout->setObjectName("actionLogout");
         actionManageComputers = new QAction(ComputerClub);
         actionManageComputers->setObjectName("actionManageComputers");
         actionManageTariffs = new QAction(ComputerClub);
@@ -130,7 +130,7 @@ public:
         menubar->addAction(menuSessions->menuAction());
         menubar->addAction(menuReports->menuAction());
         menubar->addAction(menuHelp->menuAction());
-        menuFile->addAction(actionExit);
+        menuFile->addAction(actionLogout);
         menuManage->addAction(actionManageComputers);
         menuManage->addAction(actionManageTariffs);
         menuManage->addAction(actionManageUsers);
@@ -150,7 +150,7 @@ public:
     void retranslateUi(QMainWindow *ComputerClub)
     {
         ComputerClub->setWindowTitle(QCoreApplication::translate("ComputerClub", "MainWindow", nullptr));
-        actionExit->setText(QCoreApplication::translate("ComputerClub", "\320\222\321\213\321\205\320\276\320\264", nullptr));
+        actionLogout->setText(QCoreApplication::translate("ComputerClub", "\320\222\321\213\321\205\320\276\320\264", nullptr));
         actionManageComputers->setText(QCoreApplication::translate("ComputerClub", "\320\232\320\276\320\274\320\277\321\214\321\216\321\202\320\265\321\200\321\213", nullptr));
         actionManageTariffs->setText(QCoreApplication::translate("ComputerClub", "\320\242\320\260\321\200\320\270\321\204\321\213", nullptr));
         actionManageUsers->setText(QCoreApplication::translate("ComputerClub", "\320\237\320\276\320\273\321\214\320\267\320\276\320\262\320\260\321\202\320\265\320\273\320\270", nullptr));

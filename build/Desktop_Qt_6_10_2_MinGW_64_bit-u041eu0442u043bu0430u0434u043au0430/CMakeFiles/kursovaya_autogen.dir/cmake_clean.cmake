@@ -4,6 +4,7 @@ file(REMOVE_RECURSE
   "kursovaya_autogen/include/ui_computerclub.h"
   "kursovaya_autogen/include/ui_login_dialog.h"
   "kursovaya_autogen/include/ui_register_dialog.h"
+  "kursovaya_autogen/include/ui_session_details_dialog.h"
   "kursovaya_autogen/include/ui_session_dialog.h"
   "kursovaya_autogen/include/ui_session_manager_dialog.h"
   "kursovaya_autogen/include/ui_tariff_dialog.h"

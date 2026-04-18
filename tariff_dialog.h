@@ -14,7 +14,7 @@ class TariffDialog : public QDialog
 
 public:
     explicit TariffDialog(QWidget *parent = nullptr);
-    explicit TariffDialog(Tariff* tariff, QWidget *parent = nullptr); // Для редактирования
+    explicit TariffDialog(Tariff* tariff, QWidget *parent = nullptr);
     ~TariffDialog();
 
 private slots:
@@ -25,7 +25,7 @@ private:
     void clearInputs();
 
     Ui::TariffDialog *ui;
-    Tariff* m_editTariff; // nullptr если создание нового
+    Tariff* m_editTariff;
 };
 
 #endif // TARIFF_DIALOG_H

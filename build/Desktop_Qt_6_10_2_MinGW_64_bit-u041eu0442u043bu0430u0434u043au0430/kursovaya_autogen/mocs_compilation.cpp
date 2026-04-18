@@ -3,6 +3,7 @@
 #include "EWIEGA46WW/moc_computerclub.cpp"
 #include "EWIEGA46WW/moc_login_dialog.cpp"
 #include "EWIEGA46WW/moc_register_dialog.cpp"
+#include "EWIEGA46WW/moc_session_details_dialog.cpp"
 #include "EWIEGA46WW/moc_session_dialog.cpp"
 #include "EWIEGA46WW/moc_session_manager_dialog.cpp"
 #include "EWIEGA46WW/moc_tariff_dialog.cpp"

@@ -388,6 +388,12 @@
 			null
 		],
 		[
+			"C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/session_details_dialog.h",
+			"MU",
+			"EWIEGA46WW/moc_session_details_dialog.cpp",
+			null
+		],
+		[
 			"C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/session_dialog.h",
 			"MU",
 			"EWIEGA46WW/moc_session_dialog.cpp",
@@ -540,6 +546,11 @@
 		],
 		[
 			"C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/register_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/session_details_dialog.cpp",
 			"MU",
 			null
 		],

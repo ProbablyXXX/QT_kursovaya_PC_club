@@ -48,6 +48,10 @@ void LoginDialog::on_btnLogin_clicked()
     // Создаем и показываем главное окно
     ComputerClub *computerClub = new ComputerClub(user);
     computerClub->show();
+    if (user && user->getPassword() == password) {
+        m_lastLogin = login;  // ← добавить эту строку
+        accept();
+    }
 }
 
 void LoginDialog::on_btnRegister_clicked()

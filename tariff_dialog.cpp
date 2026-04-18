@@ -3,7 +3,6 @@
 #include "managers/datamanager.h"
 #include <QMessageBox>
 
-// Конструктор для создания нового тарифа
 TariffDialog::TariffDialog(QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::TariffDialog)
@@ -13,7 +12,6 @@ TariffDialog::TariffDialog(QWidget *parent)
     clearInputs();
 }
 
-// Конструктор для редактирования существующего тарифа
 TariffDialog::TariffDialog(Tariff* tariff, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::TariffDialog)
@@ -21,10 +19,10 @@ TariffDialog::TariffDialog(Tariff* tariff, QWidget *parent)
 {
     ui->setupUi(this);
 
-    // Заполняем поля данными тарифа
     ui->leName->setText(tariff->getName());
     ui->dsbPrice->setValue(tariff->getPricePerHour());
     ui->teDescription->setPlainText(tariff->getDescription());
+    ui->dsbDiscount->setValue(tariff->getDiscount());  // ← добавить
 
     setWindowTitle("Редактирование тарифа");
 }
@@ -39,11 +37,11 @@ void TariffDialog::clearInputs()
     ui->leName->clear();
     ui->dsbPrice->setValue(100);
     ui->teDescription->clear();
+    ui->dsbDiscount->setValue(0);  // ← добавить
 }
 
 void TariffDialog::on_btnSave_clicked()
 {
-    // Проверка ввода
     QString name = ui->leName->text().trimmed();
     if (name.isEmpty()) {
         QMessageBox::warning(this, "Ошибка", "Введите название тарифа");
@@ -57,18 +55,18 @@ void TariffDialog::on_btnSave_clicked()
     }
 
     QString description = ui->teDescription->toPlainText().trimmed();
+    double discount = ui->dsbDiscount->value();  // ← добавить
 
     if (m_editTariff) {
-        // Редактирование существующего тарифа
         m_editTariff->setName(name);
         m_editTariff->setPricePerHour(price);
         m_editTariff->setDescription(description);
+        m_editTariff->setDiscount(discount);  // ← добавить
         DataManager::getInstance().updateTariff(*m_editTariff);
         QMessageBox::information(this, "Успех", "Тариф обновлен");
     } else {
-        // Создание нового тарифа
         int newId = DataManager::getInstance().getNextTariffId();
-        Tariff newTariff(newId, name, price, description);
+        Tariff newTariff(newId, name, price, description, discount);
         DataManager::getInstance().addTariff(newTariff);
         QMessageBox::information(this, "Успех", "Тариф добавлен");
     }

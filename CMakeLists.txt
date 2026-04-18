@@ -26,6 +26,7 @@ set(SOURCES
     models/user.cpp
     user_manager_dialog.cpp
     session_manager_dialog.cpp
+    session_details_dialog.cpp
 )
 
 set(HEADERS
@@ -43,6 +44,7 @@ set(HEADERS
     models/user.h
     strategies/pricestrategy.h
     session_manager_dialog.h
+    session_details_dialog.h
 )
 
 set(FORMS
@@ -54,6 +56,7 @@ set(FORMS
     tariff_dialog.ui
     user_manager_dialog.ui
     session_manager_dialog.ui
+    session_details_dialog.ui
 )
 
 add_executable(kursovaya ${SOURCES} ${HEADERS} ${FORMS}
@@ -62,7 +65,10 @@ add_executable(kursovaya ${SOURCES} ${HEADERS} ${FORMS}
     user_manager_dialog.ui
     session_manager_dialog.h
     session_manager_dialog.cpp
-    session_manager_dialog.ui)
+    session_manager_dialog.ui
+    session_details_dialog.h
+    session_details_dialog.cpp
+    session_details_dialog.ui)
 
 target_link_libraries(kursovaya Qt6::Core Qt6::Widgets)
 target_include_directories(kursovaya PRIVATE

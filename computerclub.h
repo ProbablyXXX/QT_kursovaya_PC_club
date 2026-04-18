@@ -5,6 +5,7 @@
 #include <QTableWidgetItem>
 #include <QInputDialog>
 #include "models/user.h"
+#include <QAction>
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class ComputerClub; }
@@ -17,6 +18,7 @@ class ComputerClub : public QMainWindow
 public:
     ComputerClub(User* currentUser, QWidget *parent = nullptr);
     ~ComputerClub();
+    bool isLogoutRequested() const { return m_logoutRequested; }
 
 private slots:
     void on_actionExit_triggered();
@@ -24,6 +26,7 @@ private slots:
     void on_actionManageComputers_triggered();
     void on_actionManageTariffs_triggered();
     void on_actionManageUsers_triggered();
+    void on_actionManageSessions_triggered();
     void on_actionNewSession_triggered();
     void on_actionMySessions_triggered();
     void on_actionRevenueReport_triggered();
@@ -33,16 +36,17 @@ private slots:
     void on_btnNewSession_clicked();
     void on_twComputers_itemDoubleClicked(QTableWidgetItem *item);
     void on_twSessions_itemDoubleClicked(QTableWidgetItem *item);
-    void on_actionManageSessions_triggered();
 
 private:
     void setupUI();
     void loadComputersTable();
     void loadSessionsTable();
     void updateBalanceDisplay();
+    bool m_logoutRequested = false;
 
     Ui::ComputerClub *ui;
     User* m_currentUser;
+
 };
 
 #endif // COMPUTERCLUB_H

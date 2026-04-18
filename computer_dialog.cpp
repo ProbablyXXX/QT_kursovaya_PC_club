@@ -3,7 +3,6 @@
 #include "managers/datamanager.h"
 #include <QMessageBox>
 
-// Конструктор для создания нового компьютера
 ComputerDialog::ComputerDialog(QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::ComputerDialog)
@@ -14,7 +13,6 @@ ComputerDialog::ComputerDialog(QWidget *parent)
     clearInputs();
 }
 
-// Конструктор для редактирования существующего компьютера
 ComputerDialog::ComputerDialog(Computer* computer, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::ComputerDialog)
@@ -23,11 +21,9 @@ ComputerDialog::ComputerDialog(Computer* computer, QWidget *parent)
     ui->setupUi(this);
     loadStatuses();
 
-    // Заполняем поля данными компьютера
     ui->leNumber->setText(QString::number(computer->getNumber()));
     ui->leSpecs->setText(computer->getSpecs());
 
-    // Выбираем соответствующий статус в комбобоксе
     int index = ui->cbStatus->findData(computer->getStatus());
     if (index >= 0) {
         ui->cbStatus->setCurrentIndex(index);
@@ -56,9 +52,19 @@ void ComputerDialog::clearInputs()
     ui->cbStatus->setCurrentIndex(0);
 }
 
+bool ComputerDialog::isNumberUnique(int number, int excludeId)
+{
+    QList<Computer> computers = DataManager::getInstance().getComputers();
+    for (const Computer& computer : computers) {
+        if (computer.getNumber() == number && computer.getId() != excludeId) {
+            return false;
+        }
+    }
+    return true;
+}
+
 void ComputerDialog::on_btnSave_clicked()
 {
-    // Проверка ввода
     QString numberStr = ui->leNumber->text().trimmed();
     if (numberStr.isEmpty()) {
         QMessageBox::warning(this, "Ошибка", "Введите номер компьютера");
@@ -72,6 +78,13 @@ void ComputerDialog::on_btnSave_clicked()
         return;
     }
 
+    // Проверка уникальности номера
+    int excludeId = m_editComputer ? m_editComputer->getId() : -1;
+    if (!isNumberUnique(number, excludeId)) {
+        QMessageBox::warning(this, "Ошибка", "Компьютер с таким номером уже существует");
+        return;
+    }
+
     QString specs = ui->leSpecs->text().trimmed();
     if (specs.isEmpty()) {
         QMessageBox::warning(this, "Ошибка", "Введите характеристики компьютера");
@@ -81,14 +94,12 @@ void ComputerDialog::on_btnSave_clicked()
     ComputerStatus status = static_cast<ComputerStatus>(ui->cbStatus->currentData().toInt());
 
     if (m_editComputer) {
-        // Редактирование существующего компьютера
         m_editComputer->setNumber(number);
         m_editComputer->setSpecs(specs);
         m_editComputer->setStatus(status);
         DataManager::getInstance().updateComputer(*m_editComputer);
         QMessageBox::information(this, "Успех", "Компьютер обновлен");
     } else {
-        // Создание нового компьютера
         int newId = DataManager::getInstance().getNextComputerId();
         Computer newComputer(newId, number, specs, status);
         DataManager::getInstance().addComputer(newComputer);

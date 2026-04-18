@@ -438,10 +438,21 @@ CMakeFiles/kursovaya.dir/kursovaya_autogen/mocs_compilation.cpp.obj: \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/user.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\build\Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430\kursovaya_autogen\EWIEGA46WW/moc_login_dialog.cpp \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/login_dialog.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\build\Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430\kursovaya_autogen\EWIEGA46WW/moc_register_dialog.cpp \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/register_dialog.h \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\build\Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430\kursovaya_autogen\EWIEGA46WW/moc_session_details_dialog.cpp \
+ C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/session_details_dialog.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QTimer \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qtimer.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qbasictimer.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qeventloop.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qdeadlinetimer.h \
+ C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/session.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\build\Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430\kursovaya_autogen\EWIEGA46WW/moc_session_dialog.cpp \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/session_dialog.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\build\Desktop_Qt_6_10_2_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430\kursovaya_autogen\EWIEGA46WW/moc_session_manager_dialog.cpp \

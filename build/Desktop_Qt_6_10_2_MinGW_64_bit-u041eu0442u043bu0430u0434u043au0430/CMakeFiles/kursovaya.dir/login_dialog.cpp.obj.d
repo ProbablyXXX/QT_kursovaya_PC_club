@@ -459,6 +459,8 @@ CMakeFiles/kursovaya.dir/login_dialog.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/quuid.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsondocument.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsonparseerror.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
  C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\managers/datamanager.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QList \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qlist.h \

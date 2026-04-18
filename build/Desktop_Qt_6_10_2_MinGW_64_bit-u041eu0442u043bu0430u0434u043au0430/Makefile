@@ -418,6 +418,30 @@ register_dialog.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\kursovaya.dir\build.make CMakeFiles/kursovaya.dir/register_dialog.cpp.s
 .PHONY : register_dialog.cpp.s
 
+session_details_dialog.obj: session_details_dialog.cpp.obj
+.PHONY : session_details_dialog.obj
+
+# target to build an object file
+session_details_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\kursovaya.dir\build.make CMakeFiles/kursovaya.dir/session_details_dialog.cpp.obj
+.PHONY : session_details_dialog.cpp.obj
+
+session_details_dialog.i: session_details_dialog.cpp.i
+.PHONY : session_details_dialog.i
+
+# target to preprocess a source file
+session_details_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\kursovaya.dir\build.make CMakeFiles/kursovaya.dir/session_details_dialog.cpp.i
+.PHONY : session_details_dialog.cpp.i
+
+session_details_dialog.s: session_details_dialog.cpp.s
+.PHONY : session_details_dialog.s
+
+# target to generate assembly for a file
+session_details_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\kursovaya.dir\build.make CMakeFiles/kursovaya.dir/session_details_dialog.cpp.s
+.PHONY : session_details_dialog.cpp.s
+
 session_dialog.obj: session_dialog.cpp.obj
 .PHONY : session_dialog.obj
 
@@ -558,6 +582,9 @@ help:
 	@echo ... register_dialog.obj
 	@echo ... register_dialog.i
 	@echo ... register_dialog.s
+	@echo ... session_details_dialog.obj
+	@echo ... session_details_dialog.i
+	@echo ... session_details_dialog.s
 	@echo ... session_dialog.obj
 	@echo ... session_dialog.i
 	@echo ... session_dialog.s

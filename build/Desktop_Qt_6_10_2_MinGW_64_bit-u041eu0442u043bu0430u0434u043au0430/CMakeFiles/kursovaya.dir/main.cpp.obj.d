@@ -383,8 +383,8 @@ CMakeFiles/kursovaya.dir/main.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qvarlengtharray.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qalloc.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qguiapplication_platform.h \
- C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMessageBox \
- C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmessagebox.h \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\login_dialog.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QDialog \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qwidget.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
@@ -398,31 +398,60 @@ CMakeFiles/kursovaya.dir/main.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qfontinfo.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qfontvariableaxis.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qsizepolicy.h \
- C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\login_dialog.h \
- C:/Qt/6.10.2/mingw_64/include/QtWidgets/QDialog \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\computerclub.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMainWindow \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmainwindow.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtabwidget.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QTableWidgetItem \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtablewidget.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtableview.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractitemview.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qframe.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qabstractitemmodel.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qitemselectionmodel.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qstyleoption.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractspinbox.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qvalidator.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qregularexpression.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qslider.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractslider.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qstyle.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtabbar.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qrubberband.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/QInputDialog \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qinputdialog.h \
+ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlineedit.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextcursor.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextdocument.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qurl.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextformat.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qpen.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qtextoption.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qdialog.h \
- C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\managers/datamanager.h \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\models/user.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QString \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qstring.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/QList \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qlist.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/QDate \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcalendar.h \
- C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/user.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/QDateTime \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QJsonObject \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsonobject.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsonvalue.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcborvalue.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qcborcommon.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdatetime.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qregularexpression.h \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qurl.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/quuid.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsondocument.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qjsonparseerror.h \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
+ C:\Users\ProbablyX\Desktop\Qt\ labs\qt_kursovaya\kursovaya\managers/datamanager.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QList \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qlist.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QDate \
+ C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/user.h \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/computer.h \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/tariff.h \
  C:/Users/ProbablyX/Desktop/Qt\ labs/qt_kursovaya/kursovaya/models/session.h

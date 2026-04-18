@@ -81,23 +81,17 @@ void SessionDialog::calculateTotalPrice()
     }
 
     double hours = start.secsTo(end) / 3600.0;
+    double totalPrice = hours * tariff->getPricePerHour();
 
-    // Выбор стратегии расчета в зависимости от времени
-    PriceStrategy* strategy = nullptr;
-    int hour = start.time().hour();
-
-    if (hour >= 22 || hour <= 8) {
-        strategy = new NightPriceStrategy();
-    } else if (tariff->getName() == "VIP") {
-        strategy = new VipPriceStrategy();
-    } else {
-        strategy = new StandardPriceStrategy();
+    // Применяем скидку из тарифа
+    double discount = tariff->getDiscount();
+    if (discount > 0) {
+        totalPrice = totalPrice * (1 - discount / 100);
     }
 
-    double totalPrice = strategy->calculatePrice(hours, tariff->getPricePerHour());
-    delete strategy;
-
-    ui->lblTotalPrice->setText(QString("%1 руб. (%2 ч.)").arg(totalPrice, 0, 'f', 2).arg(hours, 0, 'f', 1));
+    ui->lblTotalPrice->setText(QString("%1 руб. (%2 ч.)")
+                                   .arg(totalPrice, 0, 'f', 2)
+                                   .arg(hours, 0, 'f', 1));
 }
 
 void SessionDialog::on_cbComputer_currentIndexChanged(int index)
@@ -171,9 +165,11 @@ void SessionDialog::on_btnBook_clicked()
         strategy = new StandardPriceStrategy();
     }
 
-    double totalPrice = strategy->calculatePrice(hours, tariff->getPricePerHour());
-    delete strategy;
-
+    double totalPrice = hours * tariff->getPricePerHour();
+    double discount = tariff->getDiscount();
+    if (discount > 0) {
+        totalPrice = totalPrice * (1 - discount / 100);
+    }
     if (m_currentUser->getBalance() < totalPrice) {
         QMessageBox::warning(this, "Ошибка",
                              QString("Недостаточно средств. Требуется: %1 руб., доступно: %2 руб.")

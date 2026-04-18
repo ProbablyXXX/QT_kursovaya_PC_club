@@ -130,7 +130,7 @@
     <property name="title">
      <string>Файл</string>
     </property>
-    <addaction name="actionExit"/>
+    <addaction name="actionLogout"/>
    </widget>
    <widget class="QMenu" name="menuManage">
     <property name="title">
@@ -169,7 +169,7 @@
    <addaction name="menuHelp"/>
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
-  <action name="actionExit">
+  <action name="actionLogout">
    <property name="text">
     <string>Выход</string>
    </property>

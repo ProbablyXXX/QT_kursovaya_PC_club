@@ -20,6 +20,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/models/tariff.cpp" "CMakeFiles/kursovaya.dir/models/tariff.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/models/tariff.cpp.obj.d"
   "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/models/user.cpp" "CMakeFiles/kursovaya.dir/models/user.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/models/user.cpp.obj.d"
   "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/register_dialog.cpp" "CMakeFiles/kursovaya.dir/register_dialog.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/register_dialog.cpp.obj.d"
+  "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/session_details_dialog.cpp" "CMakeFiles/kursovaya.dir/session_details_dialog.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/session_details_dialog.cpp.obj.d"
   "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/session_dialog.cpp" "CMakeFiles/kursovaya.dir/session_dialog.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/session_dialog.cpp.obj.d"
   "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/session_manager_dialog.cpp" "CMakeFiles/kursovaya.dir/session_manager_dialog.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/session_manager_dialog.cpp.obj.d"
   "C:/Users/ProbablyX/Desktop/Qt labs/qt_kursovaya/kursovaya/tariff_dialog.cpp" "CMakeFiles/kursovaya.dir/tariff_dialog.cpp.obj" "gcc" "CMakeFiles/kursovaya.dir/tariff_dialog.cpp.obj.d"

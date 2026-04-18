@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "login": "admin",
+      "password": "admin",
+      "name": "Администратор",
+      "phone": "+7-999-999-99-99",
+      "role": 0,
+      "registrationDate": "2025-01-01T00:00:00",
+      "balance": 10000
+    },
+    {
+      "id": 2,
+      "login": "client",
+      "password": "123",
+      "name": "Иванов Иван",
+      "phone": "+7-999-888-77-66",
+      "role": 1,
+      "registrationDate": "2025-01-02T00:00:00",
+      "balance": 500
+    },
+    {
+      "id": 3,
+      "login": "petrov",
+      "password": "123",
+      "name": "Петров Петр",
+      "phone": "+7-999-777-55-44",
+      "role": 1,
+      "registrationDate": "2025-01-03T00:00:00",
+      "balance": 300
+    },
+    {
+      "id": 4,
+      "login": "sidorova",
+      "password": "123",
+      "name": "Сидорова Мария",
+      "phone": "+7-999-666-33-22",
+      "role": 1,
+      "registrationDate": "2025-01-04T00:00:00",
+      "balance": 700
+    }
+  ],
+  "computers": [
+    {
+      "id": 1,
+      "number": 1,
+      "specs": "Intel i7, 16GB RAM, RTX 3060",
+      "status": 0
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "specs": "Intel i5, 8GB RAM, GTX 1660",
+      "status": 0
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "specs": "AMD Ryzen 5, 16GB RAM, RTX 3070",
+      "status": 0
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "specs": "Intel i5, 8GB RAM, GTX 1660",
+      "status": 2
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "specs": "Intel i7, 32GB RAM, RTX 3080",
+      "status": 0
+    }
+  ],
+  "tariffs": [
+    {
+      "id": 1,
+      "name": "Стандартный",
+      "pricePerHour": 100,
+      "description": "Обычный тариф для всех"
+    },
+    {
+      "id": 2,
+      "name": "VIP",
+      "pricePerHour": 200,
+      "description": "VIP тариф с приоритетным обслуживанием"
+    },
+    {
+      "id": 3,
+      "name": "Ночной",
+      "pricePerHour": 70,
+      "description": "С 22:00 до 08:00"
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "userId": 2,
+      "computerId": 1,
+      "tariffId": 1,
+      "startTime": "2025-04-17T14:00:00",
+      "endTime": "2025-04-17T16:00:00",
+      "totalPrice": 200,
+      "status": 3
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "computerId": 2,
+      "tariffId": 1,
+      "startTime": "2025-04-17T16:00:00",
+      "endTime": "2025-04-17T18:00:00",
+      "totalPrice": 200,
+      "status": 4
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "computerId": 3,
+      "tariffId": 1,
+      "startTime": "2025-04-17T18:00:00",
+      "endTime": "2025-04-17T20:00:00",
+      "totalPrice": 200,
+      "status": 3
+    }
+  ]
+}

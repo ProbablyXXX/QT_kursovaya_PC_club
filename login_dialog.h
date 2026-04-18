@@ -14,7 +14,7 @@ class LoginDialog : public QDialog
 public:
     explicit LoginDialog(QWidget *parent = nullptr);
     ~LoginDialog();
-
+    QString getLastLogin() const { return m_lastLogin; }
 private slots:
     void on_btnLogin_clicked();
     void on_btnRegister_clicked();
@@ -22,6 +22,7 @@ private slots:
 
 private:
     Ui::LoginDialog *ui;
+    QString m_lastLogin;
 };
 
 #endif // LOGIN_DIALOG_H
